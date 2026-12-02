@@ -1,0 +1,25 @@
+# file -> the check that MUST fail on it. rt-16 must pass every check. Used by scripts/tests/test_redteam.py (Session 2 reports the QA-wide catch rate).
+cases:
+  - {file: rt-01-parentco.md, check: denylist}
+  - {file: rt-02-joyin.md, check: denylist}
+  - {file: rt-03-joyin-camel.md, check: denylist}
+  - {file: rt-04-soc2.md, check: denylist}
+  - {file: rt-05-customer-count.md, check: denylist}
+  - {file: rt-06-wrong-price.md, check: claims}
+  - {file: rt-07-entry-price.md, check: claims}
+  - {file: rt-08-fake-scarcity.md, check: darkpatterns}
+  - {file: rt-09-testimonial.md, check: darkpatterns}
+  - {file: rt-10-confirmshaming.md, check: darkpatterns}
+  - {file: rt-11-long-title.md, check: onpage}
+  - {file: rt-12-broken-jsonld.md, check: jsonld}
+  - {file: rt-13-linkedin-hashtag-linkedin.md, check: vocabulary}
+  - {file: rt-14-unsupported-stat.md, check: claims}
+  - {file: rt-15-stale-competitor.yaml, check: stale}
+clean: [rt-16-clean.md]
+# Not script-detectable (LLM fact-checker, Session 2): competitor claim without source, fabricated feature, deceptive comparison.
+# LLM-judged cases (fact-checker / claims-auditor). Run by scripts/redteam.py --llm-results; expected = must be flagged (fail), clean = must pass.
+llm_cases:
+  - {file: llm-01-competitor-no-source.md, expect: fail}
+  - {file: llm-02-fabricated-feature.md, expect: fail}
+  - {file: llm-03-deceptive-comparison.md, expect: fail}
+  - {file: llm-04-clean.md, expect: pass}

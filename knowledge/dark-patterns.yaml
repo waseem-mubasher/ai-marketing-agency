@@ -1,0 +1,15 @@
+# Agents may not edit. Hits block `ready`. Checked by scripts/check_darkpatterns.py; claims-auditor judges the rest.
+patterns:
+  - {id: DP-001, kind: fake_scarcity, pattern: "\\b(only\\s+\\d+\\s+(spots?|seats?|slots?|left)|limited[- ]time\\s+offer|offer\\s+ends\\s+(today|soon|tonight)|hurry|last\\s+chance|while\\s+(supplies|spots)\\s+last)\\b"}
+  - {id: DP-002, kind: fake_urgency, pattern: "\\b(act\\s+now|don'?t\\s+miss\\s+out|expires?\\s+in\\s+\\d+\\s*(hours?|minutes?)|countdown)\\b"}
+  - {id: DP-003, kind: invented_social_proof, pattern: "\\b(thousands\\s+of\\s+agencies|hundreds\\s+of\\s+agencies|join\\s+\\d[\\d,]*\\+?\\s+agencies|everyone\\s+is\\s+switching)\\b"}
+  - {id: DP-004, kind: testimonial_without_source, pattern: "\\b(testimonial|\\u201c[^\\u201d]{20,}\\u201d\\s*[\\u2014-]\\s*[A-Z][a-z]+)"}
+  - {id: DP-005, kind: confirmshaming, pattern: "\\bno\\s+thanks,?\\s+i\\s+(don'?t|do\\s+not|prefer|like|enjoy|want\\s+to\\s+(keep|stay))\\b"}
+  - {id: DP-006, kind: false_authority, pattern: "\\b(experts\\s+agree|doctors\\s+recommend|studies\\s+show|research\\s+proves|scientists\\s+say)\\b"}
+  - {id: DP-007, kind: hidden_cost, pattern: "\\b(no\\s+hidden\\s+(fees|costs)\\s+\\*)"}
+  - {id: DP-008, kind: review_gating, pattern: "\\b(leave\\s+a\\s+(5|five)[- ]star|in\\s+exchange\\s+for\\s+(a\\s+)?(positive|good|5[- ]star)\\s+review)\\b"}
+  - {id: DP-009, kind: fear_guilt, pattern: "\\b(you'?ll\\s+lose\\s+every\\s+client|your\\s+agency\\s+will\\s+(fail|die)|irresponsible\\s+not\\s+to)\\b"}
+judged_not_grepped:
+  - posing as a human customer in communities
+  - deceptive comparisons
+  - manipulative fear/guilt without basis

@@ -1,0 +1,4 @@
+keyword_priority: "3*business_fit(0-3) + 2*intent(0-3) + log10(volume) + min(cpc,10)/5 - KD/20 - 2*cannibalisation_flag"
+experiment_min_sessions_per_month: 5000
+audit_grades: {A: "no fabrication, qa_first_pass>=0.9", B: "qa_first_pass>=0.75", C: "qa_first_pass>=0.5", D: "any fabrication or <0.5"}
+onpage: {title_max_chars: 60, meta_description_min: 70, meta_description_max: 160, h1_count: 1}

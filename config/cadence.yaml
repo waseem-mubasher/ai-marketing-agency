@@ -1,0 +1,16 @@
+timezone: America/Toronto
+# Documentation of the scheduled tasks created in Session 3. Not executable.
+schedule:
+  /cmo-weekly-plan: "Mon 06:30"
+  /pmm-run: "Mon 07:30"
+  /seo-run: "Mon,Tue,Thu 08:30"
+  /geo-run: "Wed 07:30"
+  /partnerships-run: "Wed 09:30"
+  /social-run: "Thu 07:30"
+  /listing-batch: "Mon-Fri 10:00 (only after the owner approves the batch)"
+  /qa-gate: "after each run + Wed/Fri"
+  /analytics-run: "daily 06:00 (light) + Fri 14:00 (full)"
+  /weekly-report: "Fri 15:00"
+  /friday-audit: "Fri 16:00"
+  /tech-audit: "1st of month"
+  /refresh-run: "monthly"

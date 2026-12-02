@@ -1,0 +1,15 @@
+# Ground truth for all agents. The owner confirms changes.
+# status: verified | needs-owner-verification | roadmap.  Anything not `verified` MUST NOT appear in public copy.
+# Replace the example facts below with your own. The example company is "Joiyn".
+meta:
+  plans_source_of_truth: "Point this at your own pricing source (an API, a database, a pricing page). Plans and prices below are pointers; re-read the source."
+  # Prices agents may state, by plan name. scripts/check_claims_coverage.py flags any other price for these plans.
+  plan_prices_usd: {Solo: [0], Agency: [89, 888], Pro: [239, 2388]}
+facts:
+  - {id: PF-001, statement: "Joiyn lets a marketing agency request OAuth access to client ad and analytics accounts through one link; the client signs in with the platform account they already use.", status: verified, source_path: "your product docs", verified_at: 2026-12-02, owner: owner}
+  - {id: PF-002, statement: "Clients do not create a Joiyn account and never share a password with Joiyn.", status: verified, source_path: "your product docs", verified_at: 2026-12-02, owner: owner}
+  - {id: PF-003, statement: "Joiyn covers the access step of client onboarding; it does not replace intake forms, briefs or contracts.", status: verified, source_path: "your product docs", verified_at: 2026-12-02, owner: owner}
+  - {id: PF-011, statement: "Plan prices (USD): Agency $89/mo ($888/yr), Pro $239/mo ($2,388/yr).", status: verified, source_path: "your pricing source", verified_at: 2026-12-02, owner: owner}
+  - {id: PF-012, statement: "Solo is free forever.", status: verified, source_path: "your pricing source", verified_at: 2026-12-02, owner: owner}
+  - {id: PF-020, statement: "Example of an unverified fact: the product holds an industry security certification.", status: needs-owner-verification, source_path: "marketing site", verified_at: null, owner: owner, note: "Never use until an audit report exists."}
+  - {id: PF-017, statement: "There are no paying-customer counts, customer quotes or awards to cite.", status: verified, source_path: "owner", verified_at: 2026-12-02, owner: owner}

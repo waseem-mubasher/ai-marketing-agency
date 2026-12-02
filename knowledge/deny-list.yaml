@@ -1,0 +1,13 @@
+# Agents may not edit. Case-insensitive regex patterns. Checked by scripts/check_denylist.py.
+banned_names:
+  - {id: DL-001, pattern: "acme\\s*holdings", reason: "Joiyn is standalone; no public connection to the parent company"}
+  - {id: DL-002, pattern: "acme\\s*holdings", reason: "same"}
+  - {id: DL-003, pattern: "\\bjoyin\\b", reason: "misspelling of Joiyn"}
+  - {id: DL-004, pattern: "joy-?in\\b", reason: "misspelling (JoyIn)"}
+  - {id: DL-005, pattern: "\\bjoiin\\b", reason: "different product (accounting); never use for Joiyn", allow_in: ["knowledge/product-facts.yaml", "knowledge/positioning.md"]}
+banned_claim_types:
+  - {id: DC-001, pattern: "\\bsoc\\s*2\\s*(type\\s*(i|ii|1|2)\\s*)?(certified|compliant|audited|attested)", reason: "Joiyn is not certified; at most 'SOC2-aligned controls' pending owner verification"}
+  - {id: DC-002, pattern: "\\b(trusted|used|loved)\\s+by\\s+\\d+", reason: "invented customer count"}
+  - {id: DC-003, pattern: "\\bwe(?:'ve| have)?\\s+onboarded\\s+\\d+", reason: "invented customer count"}
+  - {id: DC-004, pattern: "\\b(award[- ]winning|#1\\s+rated|best[- ]in[- ]class)\\b", reason: "unverifiable superlative/award"}
+  - {id: DC-005, pattern: "\\b\\d{2,}%\\s+(of\\s+)?(agencies|marketers|clients)\\b", reason: "statistic needs a cited source; add to claims-register first", severity: warn}

@@ -1,0 +1,4 @@
+# TEST ONLY register (approved_by: fixture). The real register is knowledge/claims-register.yaml.
+claims:
+  - {id: CL-001, text: "fixture", source: PF-002, status: approved, last_verified: 2026-12-02, approved_by: fixture}
+  - {id: CL-003, text: "fixture", source: PF-011, status: approved, last_verified: 2026-12-02, approved_by: fixture}

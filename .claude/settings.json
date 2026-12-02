@@ -1,0 +1,63 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Read(**/*credentials*.json)",
+      "Read(**/*service-account*.json)",
+      "Read(**/*.pem)",
+      "Read(**/*.key)",
+      "Write(config/autonomy.yaml)",
+      "Edit(config/autonomy.yaml)",
+      "Write(config/models.yaml)",
+      "Edit(config/models.yaml)",
+      "Write(knowledge/deny-list.yaml)",
+      "Edit(knowledge/deny-list.yaml)",
+      "Write(knowledge/dark-patterns.yaml)",
+      "Edit(knowledge/dark-patterns.yaml)",
+      "Write(.claude/agents/**)",
+      "Edit(.claude/agents/**)",
+      "Write(.claude/settings.json)",
+      "Edit(.claude/settings.json)",
+      "Bash(git push --force*)",
+      "Bash(git push * main)",
+      "Bash(curl * | *sh*)",
+      "Bash(npx -y *)",
+      "Bash(rm -rf *)"
+    ]
+  },
+  "env": {},
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Task|Agent|Write|Edit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks_log_run.py\""
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks_log_run.py\""
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks_log_run.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

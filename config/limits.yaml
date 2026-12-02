@@ -1,0 +1,9 @@
+max_open_growth_prs: 3
+max_tickets_draft_plus_edit: 5
+max_new_pages_per_week: {phase1: 2, phase2: 3}
+max_social_scripts_per_batch: 5
+directory_submissions: {per_day: 3, per_week: 15}
+gsc_request_indexing_per_day: 10
+max_programmatic_pages_total: 20
+geo_probe: {prompts_per_week: 30, runs_per_prompt: 5, max_web_searches_per_week: 0, note: "set after verifying web-search cost; $10 per 1,000 searches on the Claude API (pricing page, 2026-12-02)"}
+max_qa_loopbacks: 2

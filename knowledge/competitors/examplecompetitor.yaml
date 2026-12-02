@@ -1,0 +1,6 @@
+# Only facts with a live URL + retrieved_at. Stale after 30 days (-> compare-page refresh ticket, page marked "unverified").
+competitor: ExampleCompetitor
+stale_after_days: 30
+facts:
+  - {id: EC-001, statement: "Example fact: lists three paid plans on its pricing page", url: "https://competitor.example/pricing", retrieved_at: 2026-12-02}
+discrepancies_found: []

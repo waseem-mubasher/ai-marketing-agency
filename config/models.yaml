@@ -1,0 +1,217 @@
+aliases:
+  opus: claude-opus-5-5
+  sonnet: claude-sonnet-5-5
+  haiku: claude-haiku-5-5
+  fable: claude-fable-5-2
+tier_order:
+- haiku
+- sonnet
+- opus
+- fable
+monthly_hard_ceiling_usd: 1000
+escalate_at_fraction: 0.8
+alias_ids_verified: false
+note: Alias->ID values come from the growth spec; Anthropic's pricing page does not
+  list API IDs. Verify against the models API before Session 3.
+roles:
+  cmo:
+    default: opus
+    fallback: fable
+    weekly_ceiling_usd: 40
+    fallback_use: quarterly strategy only
+  kw-researcher:
+    default: sonnet
+    fallback: haiku
+    weekly_ceiling_usd: 15
+  tech-auditor:
+    default: sonnet
+    fallback: opus
+    weekly_ceiling_usd: 15
+  onpage-optimizer:
+    default: sonnet
+    fallback: haiku
+    weekly_ceiling_usd: 15
+  brief-writer:
+    default: sonnet
+    fallback: opus
+    weekly_ceiling_usd: 15
+  seo-writer:
+    default: opus
+    fallback: sonnet
+    weekly_ceiling_usd: 15
+  programmatic-builder:
+    default: sonnet
+    fallback: haiku
+    weekly_ceiling_usd: 15
+  backlink-analyst:
+    default: haiku
+    fallback: sonnet
+    weekly_ceiling_usd: 5
+  listing-submitter:
+    default: sonnet
+    fallback: opus
+    weekly_ceiling_usd: 15
+  digital-pr-agent:
+    default: sonnet
+    fallback: opus
+    weekly_ceiling_usd: 15
+  entity-consistency-agent:
+    default: haiku
+    fallback: sonnet
+    weekly_ceiling_usd: 5
+  index-monitor:
+    default: haiku
+    fallback: sonnet
+    weekly_ceiling_usd: 5
+  refresh-analyst:
+    default: haiku
+    fallback: sonnet
+    weekly_ceiling_usd: 5
+  citation-prober:
+    default: haiku
+    fallback: sonnet
+    weekly_ceiling_usd: 5
+  answer-spec-writer:
+    default: sonnet
+    fallback: opus
+    weekly_ceiling_usd: 15
+  entity-schema-auditor:
+    default: haiku
+    fallback: sonnet
+    weekly_ceiling_usd: 5
+  source-mapper:
+    default: haiku
+    fallback: sonnet
+    weekly_ceiling_usd: 5
+  crawler-guard:
+    default: haiku
+    fallback: sonnet
+    weekly_ceiling_usd: 5
+  video-script-writer:
+    default: sonnet
+    fallback: opus
+    weekly_ceiling_usd: 15
+  video-analyst:
+    default: sonnet
+    fallback: opus
+    weekly_ceiling_usd: 15
+  repurposer:
+    default: sonnet
+    fallback: haiku
+    weekly_ceiling_usd: 15
+  youtube-packager:
+    default: haiku
+    fallback: sonnet
+    weekly_ceiling_usd: 5
+  social-listener:
+    default: haiku
+    fallback: sonnet
+    weekly_ceiling_usd: 5
+  positioning-strategist:
+    default: opus
+    fallback: sonnet
+    weekly_ceiling_usd: 25
+  competitive-intel:
+    default: sonnet
+    fallback: haiku
+    weekly_ceiling_usd: 15
+  voc-researcher:
+    default: sonnet
+    fallback: sonnet
+    weekly_ceiling_usd: 15
+  web-copywriter:
+    default: opus
+    fallback: sonnet
+    weekly_ceiling_usd: 25
+  persuasion-reviewer:
+    default: opus
+    fallback: sonnet
+    weekly_ceiling_usd: 25
+  newsletter-editor:
+    default: sonnet
+    fallback: haiku
+    weekly_ceiling_usd: 15
+  brand-visual-producer:
+    default: sonnet
+    fallback: opus
+    weekly_ceiling_usd: 15
+  product-knowledge-steward:
+    default: sonnet
+    fallback: haiku
+    weekly_ceiling_usd: 15
+  partnership-scout:
+    default: sonnet
+    fallback: haiku
+    weekly_ceiling_usd: 15
+  marketplace-agent:
+    default: sonnet
+    fallback: opus
+    weekly_ceiling_usd: 15
+  community-drafter:
+    default: sonnet
+    fallback: haiku
+    weekly_ceiling_usd: 15
+  review-coordinator:
+    default: sonnet
+    fallback: haiku
+    weekly_ceiling_usd: 15
+  perf-reporter:
+    default: haiku
+    fallback: sonnet
+    weekly_ceiling_usd: 5
+  anomaly-watch:
+    default: haiku
+    fallback: sonnet
+    weekly_ceiling_usd: 5
+  tracking-engineer:
+    default: sonnet
+    fallback: opus
+    weekly_ceiling_usd: 15
+  publisher:
+    default: sonnet
+    fallback: haiku
+    weekly_ceiling_usd: 15
+  automation-operator:
+    default: haiku
+    fallback: sonnet
+    weekly_ceiling_usd: 5
+  report-writer:
+    default: sonnet
+    fallback: haiku
+    weekly_ceiling_usd: 15
+  experiment-analyst:
+    default: sonnet
+    fallback: haiku
+    weekly_ceiling_usd: 15
+  fact-checker:
+    default: opus
+    fallback: fable
+    weekly_ceiling_usd: 25
+  claims-auditor:
+    default: fable
+    fallback: opus
+    weekly_ceiling_usd: 40
+  link-auditor:
+    default: haiku
+    fallback: sonnet
+    weekly_ceiling_usd: 5
+  agent-auditor:
+    default: opus
+    fallback: sonnet
+    weekly_ceiling_usd: 25
+  red-team:
+    default: sonnet
+    fallback: haiku
+    weekly_ceiling_usd: 15
+checker_roles:
+  fact-checker: opus
+  claims-auditor: opus
+checker_for_claim_heavy: fable
+author_roles:
+- seo-writer
+- web-copywriter
+- video-script-writer
+- repurposer
+- answer-spec-writer
+- newsletter-editor
+- brief-writer

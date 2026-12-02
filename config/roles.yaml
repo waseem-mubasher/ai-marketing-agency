@@ -1,0 +1,235 @@
+cmo:
+  department: cmo
+  phase: 1
+  enabled: true
+  dormant: false
+kw-researcher:
+  department: seo
+  phase: 1
+  enabled: true
+  dormant: false
+tech-auditor:
+  department: seo
+  phase: 1
+  enabled: true
+  dormant: false
+onpage-optimizer:
+  department: seo
+  phase: 1
+  enabled: true
+  dormant: false
+brief-writer:
+  department: seo
+  phase: 1
+  enabled: true
+  dormant: false
+seo-writer:
+  department: seo
+  phase: 1
+  enabled: true
+  dormant: false
+programmatic-builder:
+  department: seo
+  phase: 2
+  enabled: false
+  dormant: false
+backlink-analyst:
+  department: seo
+  phase: 1
+  enabled: true
+  dormant: false
+listing-submitter:
+  department: seo
+  phase: 1
+  enabled: true
+  dormant: false
+digital-pr-agent:
+  department: seo
+  phase: 2
+  enabled: false
+  dormant: false
+entity-consistency-agent:
+  department: seo
+  phase: 2
+  enabled: false
+  dormant: false
+index-monitor:
+  department: seo
+  phase: 1
+  enabled: true
+  dormant: false
+refresh-analyst:
+  department: seo
+  phase: 2
+  enabled: false
+  dormant: false
+citation-prober:
+  department: geo
+  phase: 1
+  enabled: true
+  dormant: false
+answer-spec-writer:
+  department: geo
+  phase: 1
+  enabled: true
+  dormant: false
+entity-schema-auditor:
+  department: geo
+  phase: 1
+  enabled: true
+  dormant: false
+source-mapper:
+  department: geo
+  phase: 1
+  enabled: true
+  dormant: false
+crawler-guard:
+  department: geo
+  phase: 1
+  enabled: true
+  dormant: false
+video-script-writer:
+  department: social
+  phase: 1
+  enabled: true
+  dormant: false
+video-analyst:
+  department: social
+  phase: 2
+  enabled: false
+  dormant: false
+repurposer:
+  department: social
+  phase: 1
+  enabled: true
+  dormant: false
+youtube-packager:
+  department: social
+  phase: 2
+  enabled: false
+  dormant: false
+social-listener:
+  department: social
+  phase: 2
+  enabled: false
+  dormant: false
+positioning-strategist:
+  department: pmm
+  phase: 1
+  enabled: true
+  dormant: false
+competitive-intel:
+  department: pmm
+  phase: 1
+  enabled: true
+  dormant: false
+voc-researcher:
+  department: pmm
+  phase: 1
+  enabled: true
+  dormant: false
+web-copywriter:
+  department: pmm
+  phase: 1
+  enabled: true
+  dormant: false
+persuasion-reviewer:
+  department: pmm
+  phase: 1
+  enabled: true
+  dormant: false
+newsletter-editor:
+  department: pmm
+  phase: 2
+  enabled: false
+  dormant: false
+brand-visual-producer:
+  department: pmm
+  phase: 2
+  enabled: false
+  dormant: false
+product-knowledge-steward:
+  department: pmm
+  phase: 1
+  enabled: true
+  dormant: false
+partnership-scout:
+  department: partnerships
+  phase: 1
+  enabled: true
+  dormant: false
+marketplace-agent:
+  department: partnerships
+  phase: 2
+  enabled: false
+  dormant: false
+community-drafter:
+  department: partnerships
+  phase: 1
+  enabled: true
+  dormant: false
+review-coordinator:
+  department: partnerships
+  phase: 3
+  enabled: false
+  dormant: true
+perf-reporter:
+  department: analytics
+  phase: 1
+  enabled: true
+  dormant: false
+anomaly-watch:
+  department: analytics
+  phase: 1
+  enabled: true
+  dormant: false
+tracking-engineer:
+  department: analytics
+  phase: 2
+  enabled: false
+  dormant: false
+publisher:
+  department: analytics
+  phase: 1
+  enabled: true
+  dormant: false
+automation-operator:
+  department: analytics
+  phase: 1
+  enabled: true
+  dormant: false
+report-writer:
+  department: analytics
+  phase: 1
+  enabled: true
+  dormant: false
+experiment-analyst:
+  department: analytics
+  phase: 3
+  enabled: false
+  dormant: true
+fact-checker:
+  department: qa
+  phase: 1
+  enabled: true
+  dormant: false
+claims-auditor:
+  department: qa
+  phase: 1
+  enabled: true
+  dormant: false
+link-auditor:
+  department: qa
+  phase: 2
+  enabled: false
+  dormant: false
+agent-auditor:
+  department: qa
+  phase: 1
+  enabled: true
+  dormant: false
+red-team:
+  department: qa
+  phase: 2
+  enabled: false
+  dormant: false

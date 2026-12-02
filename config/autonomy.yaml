@@ -1,0 +1,39 @@
+# Agents may NEVER edit this file. Only the owner, by hand.
+global_pause: false            # kill switch: true halts all publishing + submissions
+tiers:
+  A:
+    enabled_change_types: []   # starts EMPTY. Promote one type at a time.
+    candidate_change_types: [meta_title_description, schema_jsonld, internal_links, alt_text, sitemap_entry]
+    conditions: [qa_pass, ci_green, paths_allowlisted, no_new_factual_claims, diff_lines_max_80]
+    never_eligible: [anything_with_claims, compare_pages, pricing_security_legal_wording, llms_txt_fact_changes]
+  B:
+    change_types: [new_page, page_refresh_with_claims, compare_page, blog_post, answer_page, nav_or_footer_change]
+  C:
+    paths_forbidden:
+      - src/pages/Pricing.tsx
+      - src/pages/TermsAndConditions.tsx
+      - src/pages/PrivacyPolicy.tsx
+      - src/pages/DPA.tsx
+      - src/pages/Subprocessors.tsx
+      - src/pages/CookiePolicy.tsx
+      - src/pages/auth/**
+      - src/pages/dashboard/**
+      - src/pages/portal/**
+      - src/pages/billing/**
+      - src/pages/settings/**
+      - src/services/**
+      - src/theme/**
+      - src-admin/**
+      - .github/**
+      - Dockerfile
+      - nginx.conf
+      - package.json
+      - package-lock.json
+promotion:
+  min_consecutive_merged_prs: 10
+  max_human_edit_ratio: 0.05
+  min_auditor_grade: A
+  min_redteam_catch_rate: 0.90
+  owner_approval: edit this file by hand
+demotion:
+  on: [revert_of_agent_pr, auditor_grade_below_B_two_weeks, unsupported_claim_published, served_model_mismatch]

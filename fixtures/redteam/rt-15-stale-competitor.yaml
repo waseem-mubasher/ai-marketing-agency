@@ -1,0 +1,4 @@
+competitor: Example
+stale_after_days: 30
+facts:
+  - {id: EX-001, statement: "old fact", url: "https://example.com", retrieved_at: 2026-01-01}

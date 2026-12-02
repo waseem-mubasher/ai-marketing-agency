@@ -1,0 +1,6 @@
+# Approved public claims. Only the claims-auditor adds entries; the owner approves. Content cites claim ids.
+# New entries stay `approved_by: pending-owner` (NOT usable) until the owner approves them.
+claims:
+  - {id: CL-001, text: "Clients sign in with the Google or Meta account they already use; they never give Joiyn a password.", source: PF-002, status: approved, last_verified: 2026-12-02, approved_by: owner}
+  - {id: CL-002, text: "Joiyn covers the access step of client onboarding, not intake forms or contracts.", source: PF-003, status: approved, last_verified: 2026-12-02, approved_by: owner}
+  - {id: CL-003, text: "Agency plan is $89/month and Pro is $239/month.", source: PF-011, status: approved, last_verified: 2026-12-02, approved_by: owner}
