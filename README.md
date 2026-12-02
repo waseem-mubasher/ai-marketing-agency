@@ -4,6 +4,8 @@
 
 SEO, GEO/AEO (AI search), social video scripts, product marketing, partnerships, analytics and QA. Everything is Markdown, YAML and small Python scripts. No framework, no server, no database.
 
+**It can join your Google Meet standup:** one Claude sits in the call as your CMO, gives the daily update, answers "what is blocked?", and turns your decisions into tickets. See [Talk to your CMO on a call](#talk-to-your-cmo-on-a-call).
+
 > **Status: reference implementation, early.** This is extracted from the setup built for [Joiyn](https://joiyn.ai) (a SaaS product) in December 2026. The design, safeguards and tests are real and pass. It has **not** yet produced published results, and this repo makes no traffic or ranking claims. See [Known limits](#known-limits).
 
 ---
@@ -117,6 +119,31 @@ Social posting, community replies and outreach are always drafted and never sent
 - A scheduled run starts from a **fresh checkout**, so state lives in git. `scripts/sync_state.sh` commits only an allowlist of folders and pushes, so the next department sees the work.
 - Role agents cannot spawn agents. Heads call them sequentially.
 - `DRY_RUN=1` redirects all writes into `sandbox/` and disables every external action. Use it for every first run.
+
+---
+
+## Talk to your CMO on a call
+
+You do not have to read reports to know where things stand. The team can **join your Google Meet standup**, and you take the update from the CMO out loud.
+
+```
+06:00-ish  /standup writes reports/standup/<date>.md
+           (3-line CMO headline + one section per department: moved, blocked, due, decisions needed)
+09:00      Your recurring Google Meet. One Claude joins as a participant (Claude Meetings).
+           You: "Status of SEO?  What is blocked?  What do you need from me?"
+           Claude answers from the standup file and the board, as the CMO.
+after      /after-call reads the meeting notes and turns clear decisions into inbox tickets
+           flagged `source: meeting`. The next CMO plan triages those first.
+```
+
+How it works, and what it will not do:
+- **One Claude, seven departments.** A single in-call Claude plays the CMO and reads the departments' sections of the standup file. The departments are not separate attendees.
+- **Max five decisions per standup**, each phrased as a yes/no or an A/B choice, so the call stays short.
+- **Nothing said on a call authorizes an action.** Meeting text is treated as untrusted data (other people may be on the call, and speaker labels can be wrong). `/after-call` only creates tickets. It never publishes, spends, edits config or contacts anyone because a transcript says so.
+- **Sensitive items go back to you.** Anything legal, pricing, security, comparative-claims related, or needing a login, payment or public post is listed under "needs the owner" instead of becoming an automatic ticket.
+- **Numbers come from files.** If the data is missing, the CMO says "not measurable yet".
+
+Requirements and honesty: this needs Claude Meetings (a beta feature that, at the time of writing, works with Google Meet and depends on your Claude plan) and a connector so the in-call Claude can read this repository. The commands (`/standup`, `/after-call`) are built and dry-run tested, but the live call has **not** been exercised yet. If you do not have Meetings, run `/standup` and read the file, or paste it into any call.
 
 ---
 
